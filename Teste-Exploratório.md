@@ -1,0 +1,1 @@
+[Teste exploratório](file:///C:/S2B%20-%20Documentos/Projeto/Teste%20explorat%C3%B3rio%20-%20GAMEKNOT.html)
